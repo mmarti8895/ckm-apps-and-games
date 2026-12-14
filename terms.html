@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="description" content="Terms of Use for Hilarious Banter, published by CKM Apps and Games, LLC.">
+  <title>Terms of Use | Hilarious Banter</title>
+  <style>
+    :root {
+      --bg-light: #faf8f5;
+      --bg-dark: #151329;
+      --surface-light: #ffffff;
+      --surface-dark: #1f1c3a;
+      --surface-alt-light: #f1eef7;
+      --surface-alt-dark: #272348;
+      --text-light: #1a182e;
+      --text-dark: #f4f2fa;
+      --muted-light: #4e4a6b;
+      --muted-dark: #c4c0dc;
+      --border-light: #d7d2e5;
+      --border-dark: #3b3663;
+      --accent-light: #5c3fa3;
+      --accent-dark: #83d9c8;
+      --accent-ink-light: #ffffff;
+      --accent-ink-dark: #151329;
+      --highlight-light: #9e2a62;
+      --highlight-dark: #f9ce63;
+      --focus-light: #9e2a62;
+      --focus-dark: #f9ce63;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --surface-alt: var(--surface-alt-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --border: var(--border-light);
+      --accent: var(--accent-light);
+      --accent-ink: var(--accent-ink-light);
+      --highlight: var(--highlight-light);
+      --focus: var(--focus-light);
+
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --surface-alt: var(--surface-alt-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --border: var(--border-dark);
+        --accent: var(--accent-dark);
+        --accent-ink: var(--accent-ink-dark);
+        --highlight: var(--highlight-dark);
+        --focus: var(--focus-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --surface-alt: light-dark(var(--surface-alt-light), var(--surface-alt-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+        --accent-ink: light-dark(var(--accent-ink-light), var(--accent-ink-dark));
+        --highlight: light-dark(var(--highlight-light), var(--highlight-dark));
+        --focus: light-dark(var(--focus-light), var(--focus-dark));
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      overflow-wrap: break-word;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 0.75rem;
+      inset-inline-start: 0.75rem;
+      z-index: 100;
+      padding: 0.75rem 1rem;
+      border-radius: 0.5rem;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    :where(a:any-link, [tabindex]):focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    a:any-link {
+      color: var(--accent);
+      text-underline-offset: 0.2em;
+    }
+
+    .wrap {
+      max-inline-size: 50rem;
+      margin-inline: auto;
+      padding-inline: 1.25rem;
+    }
+
+    header {
+      background-color: var(--surface);
+      border-block-end: 1px solid var(--border);
+      padding-block: 1rem;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 1.25rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-weight: 800;
+      font-size: 1.125rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark {
+      inline-size: 2.25rem;
+      block-size: 2.25rem;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 2.75rem;
+      padding: 0.375rem 0.875rem;
+      border-radius: 0.5rem;
+      border: 1px solid var(--border);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a[aria-current="page"] {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    main {
+      padding-block: 2rem 3rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.75rem, 1.35rem + 1.5vw, 2.5rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .summary-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--highlight);
+      border-radius: 0.75rem;
+      padding: 1.25rem 1.5rem;
+      margin-block-end: 2rem;
+    }
+
+    .summary-card h2 {
+      margin-block-start: 0;
+      font-size: 1.125rem;
+    }
+
+    .summary-card ul {
+      margin-block-end: 0;
+    }
+
+    h2 {
+      margin-block: 2.25rem 0.75rem;
+      font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+      line-height: 1.3;
+    }
+
+    p,
+    ul,
+    ol {
+      margin-block: 0 1rem;
+    }
+
+    li + li {
+      margin-block-start: 0.35rem;
+    }
+
+    footer {
+      border-block-start: 1px solid var(--border);
+      background-color: var(--surface);
+      padding-block: 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1.5rem;
+    }
+
+    @media (forced-colors: active) {
+      .summary-card,
+      nav a {
+        border: 1px solid CanvasText;
+      }
+    }
+
+    @media print {
+      header nav,
+      .skip-link {
+        display: none;
+      }
+
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+    <div class="wrap header-inner">
+      <div class="brand">
+        <svg class="brand-mark" aria-hidden="true" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg">
+          <rect width="108" height="108" rx="22" fill="#151329"/>
+          <circle cx="54" cy="53" r="30" fill="#83D9C8"/>
+          <circle cx="84" cy="24" r="4" fill="#ED72AA"/>
+          <polygon points="24,18 30,24 24,30 18,24" fill="#F9CE63"/>
+          <g transform="rotate(-12.6 54 52.5)">
+            <rect x="44" y="29" width="20" height="36" rx="10" fill="#151329"/>
+            <rect x="48" y="36" width="12" height="2.2" fill="#F9CE63"/>
+            <rect x="48" y="41" width="12" height="2.2" fill="#F9CE63"/>
+            <rect x="48" y="46" width="12" height="2.2" fill="#F9CE63"/>
+            <rect x="48" y="51" width="12" height="2.2" fill="#F9CE63"/>
+            <path d="M38,53 A16,16 0 0,0 70,53" fill="none" stroke="#151329" stroke-width="2.8"/>
+            <rect x="52.5" y="69" width="3" height="9" fill="#151329"/>
+            <rect x="44" y="76.5" width="20" height="3" fill="#151329"/>
+          </g>
+        </svg>
+        <span>Hilarious Banter</span>
+      </div>
+      <nav aria-label="Legal documents">
+        <ul>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html" aria-current="page">Terms of Use</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Owner note: Confirm the Effective Date and LLC formation state (Section 8) before publishing publicly. -->
+    <h1 id="main-content" tabindex="-1">Terms of Use</h1>
+    <p class="meta">
+      Published by <strong>CKM Apps and Games, LLC.</strong> &middot;
+      Effective Date: <time datetime="2026-12-14">December 14, 2026</time> &middot;
+      App ID: <code>com.hilariousbanter.com</code>
+    </p>
+
+    <div class="summary-card">
+      <h2>Key Terms at a Glance</h2>
+      <ul>
+        <li><strong>One-time purchase:</strong> Paid upfront through the official app store with no ads, subscriptions, or in-app purchases.</li>
+        <li><strong>Personal pass-and-play license:</strong> Play with friends and family in person; do not copy, scrape, or redistribute the card library or bypass purchase verification.</li>
+        <li><strong>Online activation, offline play:</strong> First activation and content downloads require an internet connection and valid store entitlement.</li>
+      </ul>
+    </div>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>
+      These Terms of Use ("Terms") govern your download, installation, and use of the <strong>Hilarious Banter</strong>
+      application and any related content downloads (collectively, the "App"), provided by
+      <strong>CKM Apps and Games, LLC.</strong> ("we," "us," or "our"). By purchasing, installing, or using the App,
+      you agree to these Terms and our <a href="privacy.html">Privacy Policy</a>. If you do not agree, do not install
+      or use the App.
+    </p>
+
+    <h2>2. Purchase, Billing &amp; Refunds</h2>
+    <p>
+      Hilarious Banter is offered as a one-time paid application through authorized app stores (such as Google Play).
+      The App does not include subscriptions, advertisements, or in-app purchases.
+    </p>
+    <p>
+      All payment processing, applicable taxes, family-sharing eligibility, and refund requests are managed
+      exclusively by the app store from which you obtained the App, subject to that store's terms and refund
+      policies. CKM Apps and Games, LLC. does not directly collect or process your payment information.
+    </p>
+
+    <h2>3. License &amp; Acceptable Use</h2>
+    <p>
+      Subject to your compliance with these Terms and the applicable app store rules, we grant you a limited,
+      non-exclusive, non-transferable, revocable license to download, install, and use the App on compatible devices
+      that you own or control for personal, non-commercial entertainment.
+    </p>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Copy, extract, scrape, republish, resell, or redistribute the App's software, visual assets, or prompt-card library.</li>
+      <li>Reverse-engineer, decompile, disassemble, or attempt to circumvent store purchase verification, cryptographic checks, or rate limits (except to the extent permitted by applicable law).</li>
+      <li>Use automated tools or excessive requests to disrupt or abuse our verification or card-download services.</li>
+    </ul>
+
+    <h2>4. Store Verification, Offline Play &amp; Content Updates</h2>
+    <p>
+      First-time activation on supported mobile platforms requires an active internet connection and a valid app-store
+      entitlement verified through the platform's store security services (such as Google Play Integrity). Once
+      activated, the App supports offline play without a periodic expiration.
+    </p>
+    <p>
+      When online, the App performs periodic nonblocking verification checks and may check for new original card
+      packs. If an online check returns an authoritative store denial (for example, after a store refund or an
+      unauthorized copy), gameplay may be locked until a valid entitlement is restored, without deleting your local
+      saved history.
+    </p>
+    <p>
+      We may add new original card packs, refine wording, or retire individual cards over time. While we aim to
+      maintain the App and its content downloads reliably, we cannot guarantee uninterrupted online availability or
+      indefinite compatibility with future operating systems, devices, or app store policy changes.
+    </p>
+
+    <h2>5. Local Data &amp; Device Changes</h2>
+    <p>
+      Your current game, used-card history, and settings are stored only on your device. Uninstalling the App,
+      clearing app data, resetting your device, or moving to a new device may result in permanent loss of local
+      history and require re-verification of your store entitlement. We are not responsible for lost local game state
+      and cannot restore or transfer local history between devices.
+    </p>
+
+    <h2>6. Original Content &amp; Intellectual Property</h2>
+    <p>
+      All software, code, rules, artwork, graphics, sound effects, and prompt cards included in Hilarious Banter are
+      original works owned by or licensed to CKM Apps and Games, LLC., and are protected by copyright and other
+      intellectual property laws.
+    </p>
+    <p>
+      Hilarious Banter is an independent party game and is not affiliated with, sponsored by, endorsed by, or
+      licensed by any third-party broadcaster, television or radio program, or game publisher. No third-party music
+      recordings or lyrics are bundled in the App; any songs, voices, or performances during gameplay are provided
+      solely by the players in the room.
+    </p>
+
+    <h2>7. Disclaimers &amp; Limitation of Liability</h2>
+    <p>
+      To the fullest extent permitted by applicable law, the App is provided <strong>"as is"</strong> and
+      <strong>"as available"</strong> without warranties of any kind, whether express, implied, or statutory,
+      including implied warranties of merchantability, fitness for a particular purpose, and non-infringement.
+    </p>
+    <p>
+      To the fullest extent permitted by applicable law, CKM Apps and Games, LLC. will not be liable for any
+      indirect, incidental, special, consequential, or punitive damages, or for any loss of local game data, arising
+      out of or relating to your use of or inability to use the App. Our total aggregate liability for any claim
+      relating to the App will not exceed the amount you actually paid for the App. Some jurisdictions do not allow
+      certain warranty disclaimers or liability limitations, so parts of this section may not apply to you.
+    </p>
+
+    <h2>8. Governing Law, Changes &amp; Contact</h2>
+    <p>
+      These Terms are governed by applicable United States federal law and the laws of the state in which
+      CKM Apps and Games, LLC. is organized, without regard to conflict-of-law principles. Nothing in these Terms
+      limits any non-waivable consumer rights you may have under applicable law.
+    </p>
+    <p>
+      We may update these Terms from time to time by posting a revised version with a new Effective Date. Continued
+      use of the App after updated Terms take effect constitutes acceptance of the changes.
+    </p>
+    <p>
+      Questions about these Terms or the App may be sent to <strong>CKM Apps and Games, LLC.</strong> at
+      <a href="mailto:ckmappsandgames@gmail.com">ckmappsandgames@gmail.com</a>.
+    </p>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 CKM Apps and Games, LLC. All rights reserved.</span>
+      <span>Contact: <a href="mailto:ckmappsandgames@gmail.com">ckmappsandgames@gmail.com</a> &middot; <a href="privacy.html">Privacy Policy</a></span>
+    </div>
+  </footer>
+</body>
+</html>

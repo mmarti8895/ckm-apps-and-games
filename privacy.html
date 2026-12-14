@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="description" content="Privacy Policy for Hilarious Banter, published by CKM Apps and Games, LLC.">
+  <title>Privacy Policy | Hilarious Banter</title>
+  <style>
+    :root {
+      --bg-light: #faf8f5;
+      --bg-dark: #151329;
+      --surface-light: #ffffff;
+      --surface-dark: #1f1c3a;
+      --surface-alt-light: #f1eef7;
+      --surface-alt-dark: #272348;
+      --text-light: #1a182e;
+      --text-dark: #f4f2fa;
+      --muted-light: #4e4a6b;
+      --muted-dark: #c4c0dc;
+      --border-light: #d7d2e5;
+      --border-dark: #3b3663;
+      --accent-light: #5c3fa3;
+      --accent-dark: #83d9c8;
+      --accent-ink-light: #ffffff;
+      --accent-ink-dark: #151329;
+      --highlight-light: #9e2a62;
+      --highlight-dark: #f9ce63;
+      --focus-light: #9e2a62;
+      --focus-dark: #f9ce63;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --surface-alt: var(--surface-alt-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --border: var(--border-light);
+      --accent: var(--accent-light);
+      --accent-ink: var(--accent-ink-light);
+      --highlight: var(--highlight-light);
+      --focus: var(--focus-light);
+
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --surface-alt: var(--surface-alt-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --border: var(--border-dark);
+        --accent: var(--accent-dark);
+        --accent-ink: var(--accent-ink-dark);
+        --highlight: var(--highlight-dark);
+        --focus: var(--focus-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --surface-alt: light-dark(var(--surface-alt-light), var(--surface-alt-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+        --accent-ink: light-dark(var(--accent-ink-light), var(--accent-ink-dark));
+        --highlight: light-dark(var(--highlight-light), var(--highlight-dark));
+        --focus: light-dark(var(--focus-light), var(--focus-dark));
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      overflow-wrap: break-word;
+    }
+
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 0.75rem;
+      inset-inline-start: 0.75rem;
+      z-index: 100;
+      padding: 0.75rem 1rem;
+      border-radius: 0.5rem;
+      background-color: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    :where(a:any-link, [tabindex]):focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    a:any-link {
+      color: var(--accent);
+      text-underline-offset: 0.2em;
+    }
+
+    .wrap {
+      max-inline-size: 50rem;
+      margin-inline: auto;
+      padding-inline: 1.25rem;
+    }
+
+    header {
+      background-color: var(--surface);
+      border-block-end: 1px solid var(--border);
+      padding-block: 1rem;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 1.25rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-weight: 800;
+      font-size: 1.125rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark {
+      inline-size: 2.25rem;
+      block-size: 2.25rem;
+      flex-shrink: 0;
+      border-radius: 0.5rem;
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 2.75rem;
+      padding: 0.375rem 0.875rem;
+      border-radius: 0.5rem;
+      border: 1px solid var(--border);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a[aria-current="page"] {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    main {
+      padding-block: 2rem 3rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.75rem, 1.35rem + 1.5vw, 2.5rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .summary-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--highlight);
+      border-radius: 0.75rem;
+      padding: 1.25rem 1.5rem;
+      margin-block-end: 2rem;
+    }
+
+    .summary-card h2 {
+      margin-block-start: 0;
+      font-size: 1.125rem;
+    }
+
+    .summary-card ul {
+      margin-block-end: 0;
+    }
+
+    h2 {
+      margin-block: 2.25rem 0.75rem;
+      font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+      line-height: 1.3;
+    }
+
+    h3 {
+      margin-block: 1.5rem 0.5rem;
+      font-size: 1.0625rem;
+      line-height: 1.35;
+    }
+
+    p,
+    ul,
+    ol {
+      margin-block: 0 1rem;
+    }
+
+    li + li {
+      margin-block-start: 0.35rem;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      max-inline-size: 100%;
+      margin-block: 1.25rem 1.75rem;
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      background-color: var(--surface);
+      container-type: inline-size;
+    }
+
+    table {
+      inline-size: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      text-align: start;
+      --label-1: "Data category";
+      --label-2: "Where it is handled";
+      --label-3: "Purpose";
+      --label-4: "Retention";
+    }
+
+    caption {
+      padding: 0.875rem 1rem;
+      font-weight: 700;
+      text-align: start;
+      background-color: var(--surface-alt);
+      border-block-end: 1px solid var(--border);
+    }
+
+    th,
+    td {
+      padding: 0.75rem 1rem;
+      vertical-align: top;
+      border-block-end: 1px solid var(--border);
+    }
+
+    thead th {
+      background-color: var(--surface-alt);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    tbody tr:last-child th,
+    tbody tr:last-child td {
+      border-block-end: 0;
+    }
+
+    tbody th {
+      font-weight: 600;
+      background-color: var(--surface);
+    }
+
+    @container (width < 38rem) {
+      table,
+      thead,
+      tbody,
+      tr,
+      th,
+      td {
+        display: block;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tbody tr {
+        padding: 0.75rem 1rem;
+        border-block-end: 1px solid var(--border);
+      }
+
+      tbody tr:last-child {
+        border-block-end: 0;
+      }
+
+      tbody th,
+      tbody td {
+        padding: 0.25rem 0;
+        border-block-end: 0;
+      }
+
+      tbody th {
+        font-weight: 700;
+        padding-block-end: 0.35rem;
+      }
+
+      tbody td::before {
+        font-weight: 700;
+        color: var(--muted);
+      }
+
+      tbody td:nth-child(2)::before {
+        content: var(--label-2) ": ";
+      }
+
+      tbody td:nth-child(3)::before {
+        content: var(--label-3) ": ";
+      }
+
+      tbody td:nth-child(4)::before {
+        content: var(--label-4) ": ";
+      }
+    }
+
+    footer {
+      border-block-start: 1px solid var(--border);
+      background-color: var(--surface);
+      padding-block: 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1.5rem;
+    }
+
+    @media (forced-colors: active) {
+      .summary-card,
+      .table-wrapper,
+      nav a {
+        border: 1px solid CanvasText;
+      }
+    }
+
+    @media print {
+      header nav,
+      .skip-link {
+        display: none;
+      }
+
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+    <div class="wrap header-inner">
+      <div class="brand">
+        <svg class="brand-mark" aria-hidden="true" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg">
+          <rect width="108" height="108" rx="22" fill="#151329"/>
+          <circle cx="54" cy="53" r="30" fill="#83D9C8"/>
+          <circle cx="84" cy="24" r="4" fill="#ED72AA"/>
+          <polygon points="24,18 30,24 24,30 18,24" fill="#F9CE63"/>
+          <g transform="rotate(-12.6 54 52.5)">
+            <rect x="44" y="29" width="20" height="36" rx="10" fill="#151329"/>
+            <rect x="48" y="36" width="12" height="2.2" fill="#F9CE63"/>
+            <rect x="48" y="41" width="12" height="2.2" fill="#F9CE63"/>
+            <rect x="48" y="46" width="12" height="2.2" fill="#F9CE63"/>
+            <rect x="48" y="51" width="12" height="2.2" fill="#F9CE63"/>
+            <path d="M38,53 A16,16 0 0,0 70,53" fill="none" stroke="#151329" stroke-width="2.8"/>
+            <rect x="52.5" y="69" width="3" height="9" fill="#151329"/>
+            <rect x="44" y="76.5" width="20" height="3" fill="#151329"/>
+          </g>
+        </svg>
+        <span>Hilarious Banter</span>
+      </div>
+      <nav aria-label="Legal documents">
+        <ul>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Owner note: Confirm the Effective Date below before publishing this file publicly. -->
+    <h1 id="main-content" tabindex="-1">Privacy Policy</h1>
+    <p class="meta">
+      Published by <strong>CKM Apps and Games, LLC.</strong> &middot;
+      Effective Date: <time datetime="2026-12-14">December 14, 2026</time> &middot;
+      App ID: <code>com.hilariousbanter.com</code>
+    </p>
+
+    <div class="summary-card">
+      <h2>Privacy at a Glance</h2>
+      <ul>
+        <li><strong>No player accounts, ads, analytics, or gameplay uploads.</strong> Your current game, used-card history, and settings stay on your device.</li>
+        <li><strong>No microphone recording or sensitive permissions.</strong> The microphone illustration is decorative only; the app requests internet access solely for store purchase verification and card-pack downloads.</li>
+        <li><strong>One-time online store activation, then indefinite offline play.</strong> Verification uses pseudonymous device/installation security checks rather than your name, email address, or gameplay history.</li>
+      </ul>
+    </div>
+
+    <h2>1. Who We Are</h2>
+    <p>
+      <strong>Hilarious Banter</strong> is published by <strong>CKM Apps and Games, LLC.</strong>
+      For privacy questions or support requests, contact us at
+      <a href="mailto:ckmappsandgames@gmail.com">ckmappsandgames@gmail.com</a>.
+    </p>
+
+    <h2>2. Data That Stays on Your Device</h2>
+    <p>
+      All gameplay state—including your current card, active session queue, used-card and retired-card history,
+      downloaded card packs, and app preferences (sound, haptics, and reduced motion)—is stored locally in the
+      app's private on-device SQLite database. We never upload your gameplay history, player names, or preferences.
+    </p>
+    <p>
+      You can clear your local used-card history at any time through <strong>Settings &rarr; Reset used cards</strong>
+      (which requires explicit confirmation and preserves your active game and settings). Because automatic cloud
+      backups and device-to-device data transfers are disabled for this app to protect installation-bound licensing,
+      uninstalling the app, clearing app data, or switching devices can permanently erase local history and require
+      reactivation. CKM Apps and Games, LLC. cannot reconstruct or restore local gameplay history.
+    </p>
+
+    <h2>3. Store Purchase Verification &amp; Offline Access</h2>
+    <p>
+      Hilarious Banter is a one-time paid application. Before first play, the app requires an internet connection
+      to verify that your installation holds a valid store entitlement:
+    </p>
+    <ul>
+      <li>
+        <strong>On Android (Google Play):</strong> The app generates a non-exportable cryptographic installation key
+        inside Android Keystore and requests a standard integrity token from the <strong>Google Play Integrity API</strong>.
+        Our Amazon Web Services (AWS) verification service validates the encrypted Play Integrity token and stores
+        only a pseudonymous SHA-256 digest of your installation public key alongside minimal entitlement metadata
+        (status, check timestamps, and grant metadata). It does not receive your Google account email, payment
+        details, or gameplay history. A <code>LICENSED</code> verdict confirms store-authorized access (including
+        permitted family-library or promotional acquisitions) and is not a cash receipt.
+      </li>
+      <li>
+        <strong>On iOS (when available):</strong> The app uses Apple's native StoreKit AppTransaction and App Attest
+        services under the same pseudonymous, account-free, installation-bound model.
+      </li>
+    </ul>
+    <p>
+      After activation, our service returns a cryptographically signed, installation-bound grant stored in
+      backup-excluded native storage so you can play offline indefinitely with no time limit. When your device is
+      online, nonblocking rechecks run at cold start after 24 hours and when checking for new content packs.
+      Temporary network or service outages never revoke an existing valid offline grant. If an online check returns
+      a verified store denial (for example, after a store refund), further gameplay is blocked without deleting your
+      local saved history, and Retry/Restore and store help remain available.
+    </p>
+
+    <h2>4. Card-Pack Downloads</h2>
+    <p>
+      When you check for or download new original card packs, the app connects over fixed-origin HTTPS using
+      short-lived (15-minute) signed credentials held only in memory. Downloads transfer static card data only—never
+      executable code, gameplay history, or account information.
+    </p>
+
+    <h2>5. Data Summary &amp; Retention</h2>
+    <p>
+      Because backend security records and cloud/store providers participate in verification and downloads, some
+      technical metadata is processed outside your device. The table below summarizes each category:
+    </p>
+
+    <div tabindex="0" role="region" aria-labelledby="data-summary-caption" class="table-wrapper">
+      <table>
+        <caption id="data-summary-caption">Summary of data processed by Hilarious Banter</caption>
+        <thead>
+          <tr>
+            <th scope="col">Data category</th>
+            <th scope="col">Where it is handled</th>
+            <th scope="col">Purpose</th>
+            <th scope="col">Retention</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Gameplay state, card history, downloaded packs &amp; preferences</th>
+            <td>On your device only (local SQLite)</td>
+            <td>Run the game, track used/retired cards, and save settings</td>
+            <td>Until you reset used cards, clear app data, or uninstall</td>
+          </tr>
+          <tr>
+            <th scope="row">Pseudonymous installation-key digest &amp; license status metadata</th>
+            <td>AWS verification service (DynamoDB)</td>
+            <td>Bind store entitlement to an installation and prevent replay/abuse</td>
+            <td>90 days of inactivity (asynchronous TTL expiry)</td>
+          </tr>
+          <tr>
+            <th scope="row">One-use verification challenges &amp; rate-limit counters</th>
+            <td>AWS verification service (DynamoDB)</td>
+            <td>Request freshness and abuse/quota protection</td>
+            <td>Challenges valid 5 minutes; rate counters expire across short minute/day windows (asynchronous TTL)</td>
+          </tr>
+          <tr>
+            <th scope="row">Raw Play Integrity proofs &amp; download cookies</th>
+            <td>Processed in memory only</td>
+            <td>Verify entitlement and authorize 15-minute pack downloads</td>
+            <td>Not stored in databases or written to application logs</td>
+          </tr>
+          <tr>
+            <th scope="row">Operational service logs</th>
+            <td>AWS CloudWatch (CloudFront access logs &amp; WAF sampling disabled)</td>
+            <td>Service reliability and error diagnostics without user tracking</td>
+            <td>7 days</td>
+          </tr>
+          <tr>
+            <th scope="row">Content publication-history backups</th>
+            <td>Same-account AWS S3 (versioned)</td>
+            <td>Preserve published card-pack release history (no gameplay or store proofs)</td>
+            <td>Noncurrent versions expire after 365 days</td>
+          </tr>
+          <tr>
+            <th scope="row">Connection &amp; security metadata (such as IP address and TLS headers)</th>
+            <td>AWS and Google (or Apple on iOS)</td>
+            <td>Transport delivery, DDoS/WAF protection, and store integrity checks</td>
+            <td>Governed by each provider's infrastructure and privacy policies</td>
+          </tr>
+          <tr>
+            <th scope="row">Support or privacy emails you send us</th>
+            <td>Publisher support inbox (<code>ckmappsandgames@gmail.com</code>)</td>
+            <td>Respond to your voluntary inquiry or privacy request</td>
+            <td>Retained as needed to resolve your request and deleted on request where feasible</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>6. Service Providers &amp; Sharing</h2>
+    <p>
+      We do not sell personal information, run third-party advertising networks, or share data for cross-app
+      tracking. Limited technical security and network metadata is processed by:
+    </p>
+    <ul>
+      <li><strong>Google LLC</strong> (Google Play &amp; Play Integrity API) for store distribution and purchase/app integrity verification.</li>
+      <li><strong>Amazon Web Services, Inc.</strong> (AWS) for hosting the entitlement verifier and static card-pack downloads.</li>
+      <li><strong>Apple Inc.</strong> (when an iOS version is distributed) for App Store distribution, StoreKit, and App Attest verification.</li>
+    </ul>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      Hilarious Banter does not create user accounts, collect names or contact details inside the app, display
+      advertising, or offer online chat or social features. We do not knowingly collect personal information from
+      children. If a parent or guardian believes a child has sent personal information to our support email address,
+      please contact <a href="mailto:ckmappsandgames@gmail.com">ckmappsandgames@gmail.com</a> and we will promptly
+      delete that correspondence.
+    </p>
+
+    <h2>8. Your Choices &amp; Privacy Requests</h2>
+    <ul>
+      <li><strong>Local data control:</strong> Reset used cards inside Settings, or clear app storage / uninstall the app from your device settings.</li>
+      <li><strong>No account-deletion portal needed:</strong> Because Hilarious Banter has no player accounts and stores only pseudonymous installation-key digests on our backend (which expire automatically after 90 days of inactivity), we cannot look up an installation by your name or email address.</li>
+      <li><strong>Support correspondence &amp; inquiries:</strong> Email <a href="mailto:ckmappsandgames@gmail.com">ckmappsandgames@gmail.com</a> to ask about this policy or request deletion of emails you sent to us.</li>
+    </ul>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy to reflect changes to the app, our infrastructure, or legal requirements.
+      When we make material changes, we will update the Effective Date at the top of this page and keep the in-app
+      privacy summary aligned with our actual practices.
+    </p>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 CKM Apps and Games, LLC. All rights reserved.</span>
+      <span>Contact: <a href="mailto:ckmappsandgames@gmail.com">ckmappsandgames@gmail.com</a> &middot; <a href="terms.html">Terms of Use</a></span>
+    </div>
+  </footer>
+</body>
+</html>
